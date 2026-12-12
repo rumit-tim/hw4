@@ -1,0 +1,10 @@
+[
+  {
+    "status": {"zone_statuses": [{"zone_id": "ru-central1-a", "status": "UNHEALTHY", "failed_active_hc": true}]},
+    "target": {"ip_address": "10.45.0.7", "subnet_id": "fl858um0ej42bm7ojnna"}
+  },
+  {
+    "status": {"zone_statuses": [{"zone_id": "ru-central1-a", "status": "HEALTHY"}]},
+    "target": {"ip_address": "10.46.0.33", "subnet_id": "ajc3s8hv13191amjpchh"}
+  }
+]
